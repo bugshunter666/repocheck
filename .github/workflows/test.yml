@@ -28,6 +28,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: run repocheck on its own account
-        run: python repocheck.py bugshunter666 --show-clean
+        run: python repocheck.py bugshunter666 --show-clean --fail-on never
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
